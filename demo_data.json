@@ -1,0 +1,58 @@
+{
+  "_comment": "FAKE DATA used by -Demo. Each block is shaped like the output of the matching Get-*Data function, so the real thresholds judge it.",
+  "Identity": {
+    "ComputerNames": ["DEMO-LAPTOP-07"],
+    "UserNames": ["dana.demo"],
+    "Domains": ["CONTOSO"],
+    "NetworkNames": ["Contoso-Guest-WiFi"],
+    "SerialNumbers": ["DEMOSN4821X"]
+  },
+  "Cpu": { "Samples": [88, 91, 79, 93, 86] },
+  "Disk": [
+    { "Drive": "C:", "SizeGB": 237.9, "FreeGB": 8.1 },
+    { "Drive": "D:", "SizeGB": 465.8, "FreeGB": 301.2 }
+  ],
+  "Uptime": { "Days": 19.4, "LastBoot": "2026-12-11 08:14" },
+  "Memory": {
+    "TotalGB": 7.8,
+    "FreeGB": 0.7,
+    "TopProcesses": [
+      { "Name": "chrome", "Count": 31, "MB": 2980 },
+      { "Name": "Teams", "Count": 6, "MB": 1240 },
+      { "Name": "OUTLOOK", "Count": 1, "MB": 610 },
+      { "Name": "MsMpEng", "Count": 1, "MB": 320 },
+      { "Name": "explorer", "Count": 1, "MB": 190 }
+    ]
+  },
+  "Adapter": { "IsUp": true, "AdapterName": "Wi-Fi", "NetworkName": "Contoso-Guest-WiFi" },
+  "IPAddress": { "IPv4": ["192.168.50.23"] },
+  "Gateway": { "Gateway": "192.168.50.1", "Replied": true },
+  "Dns": { "Servers": ["192.168.50.1"], "Working": false, "FallbackWorking": false },
+  "Internet": { "Reachable": true, "Method": "Direct connection to a public IP address." },
+  "Updates": {
+    "TimedOut": false,
+    "Titles": [
+      "DEMO Cumulative Update for Windows 11 (KB0000001)",
+      "DEMO .NET Framework Security Update (KB0000002)"
+    ],
+    "LastScanDaysAgo": 2
+  },
+  "Restart": { "Reasons": ["Windows Update"] },
+  "Defender": { "DefenderOn": true, "SignatureAgeDays": 5, "OtherAntivirus": [] },
+  "Firewall": [
+    { "Profile": "Domain", "Enabled": true },
+    { "Profile": "Private", "Enabled": true },
+    { "Profile": "Public", "Enabled": false }
+  ],
+  "Battery": { "Present": true, "ChargePercent": 42, "OnBattery": true, "HealthPercent": 58 },
+  "Events": {
+    "Critical": 1,
+    "Error": 17,
+    "Sources": [
+      { "Source": "Disk", "Count": 9 },
+      { "Source": "Service Control Manager", "Count": 5 },
+      { "Source": "DNS Client Events", "Count": 3 },
+      { "Source": "Microsoft-Windows-Kernel-Power", "Count": 1 }
+    ]
+  }
+}
